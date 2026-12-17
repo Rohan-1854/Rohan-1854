@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=600&size=36&duration=3200&pause=900&color=E8DCC6&center=true&vCenter=true&width=700&height=60&lines=Hi%2C+I'm+Rohan+Raj+%F0%9F%91%8B;Cybersecurity+Engineer;Ethical+Hacker+%26+CTF+Player;AI+Agent+Builder;Secure+Full-Stack+Developer" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=600&size=36&duration=3200&pause=900&color=E8DCC6&center=true&vCenter=true&width=700&height=60&lines=Hi%2C+I'm+Rohan+Raj+%F0%9F%91%8B;Cybersecurity+Engineer;Penetration+Tester+%26+Malware+Analyst;Incident+Responder;AI+Agent+Builder;Secure+Full-Stack+Developer" alt="Typing intro" />
 
 **I find weaknesses before attackers do: threat analysis, OSINT tooling and hardened, audited web platforms, with AI agents added where they help.**
 
@@ -16,6 +16,7 @@
 ### 🛡️ About me
 
 - 🎓 B.Tech Computer Science at **Lovely Professional University** (2023 – present)
+- 🧪 Focus: **penetration testing**, **malware analysis** and **incident response**
 - 🔐 **Cybersecurity Intern**, Deloitte (Forage): threat analysis, vulnerability assessment, incident response
 - 🤖 **AI Trainer**, Outlier: LLM evaluation, RLHF, prompt–response ranking
 - 🏆 **2nd Runner-Up** in a college CTF · **300+** LeetCode problems · **26** certifications (Oracle, Google, IBM, NPTEL…)
