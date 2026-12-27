@@ -15,7 +15,7 @@
 
 ### 🛡️ About me
 
-- 🎓 B.Tech Computer Science at **Lovely Professional University** (2023 – present)
+- 🎓 B.Tech Computer Science at **Lovely Professional University** (2023 – present) · CGPA **7.6**
 - 🧪 Focus: **penetration testing**, **malware analysis** and **incident response**
 - 🔐 **Cybersecurity Intern**, Deloitte (Forage): threat analysis, vulnerability assessment, incident response
 - 🤖 **AI Trainer**, Outlier: LLM evaluation, RLHF, prompt–response ranking
@@ -30,6 +30,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
+| **[Aegis](https://github.com/Rohan-1854/aegis)** | Security app for families and small businesses: scam checks, an end-to-end encrypted vault, site scanning and alerts | Python · FastAPI · Next.js · PostgreSQL |
 | **[Ledger](https://github.com/Rohan-1854/Ledger)** | 7-node multi-agent investment research pipeline grounded in live financial data (RAG) | Next.js · LangGraph.js · Groq · Prisma |
 | **[OSINT Toolkit](https://github.com/Rohan-1854/osint-toolkit)** | 16+ OSINT tools behind JWT auth, AES-encrypted key storage, rate limiting and SSRF protection | Python · Flask · SSE |
 | **Campus Lost & Found** | Tamper-evident custody chain (SHA-256 + AES-256-GCM); fixed 13 audit findings; 129 tests | Next.js · Express · MongoDB |
