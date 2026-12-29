@@ -17,8 +17,8 @@
 
 - 🎓 B.Tech Computer Science at **Lovely Professional University** (2023 – present) · CGPA **7.6**
 - 🧪 Focus: **penetration testing**, **malware analysis** and **incident response**
-- 🔐 **Cybersecurity Intern**, Deloitte (Forage): threat analysis, vulnerability assessment, incident response
-- 🤖 **AI Trainer**, Outlier: LLM evaluation, RLHF, prompt–response ranking
+- 🔐 **Cybersecurity Job Simulation**, Deloitte (via Forage): threat analysis, vulnerability assessment, incident response
+- 🤖 **AI Trainer** (freelance), Outlier: LLM evaluation, RLHF, prompt–response ranking
 - 🏆 **2nd Runner-Up** in a college CTF · **300+** LeetCode problems · **26** certifications (Oracle, Google, IBM, NPTEL…)
 - 💼 Open to **internships and full-time roles** in cybersecurity, AI and secure full-stack engineering
 
@@ -31,6 +31,7 @@
 | Project | What it does | Stack |
 |---|---|---|
 | **[Aegis](https://github.com/Rohan-1854/aegis)** | Security app for families and small businesses: scam checks, an end-to-end encrypted vault, site scanning and alerts | Python · FastAPI · Next.js · PostgreSQL |
+| **[SafeOwl](https://github.com/Rohan-1854/safeowl)** | Windows threat-detection app: 31 Sigma rules mapped to MITRE ATT&CK, plain-language warnings, 58 automated tests | Rust · TypeScript · React · Tauri · SQLite |
 | **[Ledger](https://github.com/Rohan-1854/Ledger)** | 7-node multi-agent investment research pipeline grounded in live financial data (RAG) | Next.js · LangGraph.js · Groq · Prisma |
 | **[OSINT Toolkit](https://github.com/Rohan-1854/osint-toolkit)** | 16+ OSINT tools behind JWT auth, AES-encrypted key storage, rate limiting and SSRF protection | Python · Flask · SSE |
 | **Campus Lost & Found** | Tamper-evident custody chain (SHA-256 + AES-256-GCM); fixed 13 audit findings; 129 tests | Next.js · Express · MongoDB |
@@ -42,9 +43,9 @@
 ### 🧰 Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,java,php&theme=dark" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,flask,laravel,tailwind&theme=dark" alt="Frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,prisma,postgres,linux,git,vercel&theme=dark" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,rust,cpp,java,php&theme=dark" alt="Languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,flask,laravel,tailwind&theme=dark" alt="Frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,prisma,postgres,docker,linux,git,vercel&theme=dark" alt="Tools" />
 </p>
 
 <p align="center">
